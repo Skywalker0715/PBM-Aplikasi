@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SampleOfCRUD</string>
+    <array name="pilihProdi">
+        <item>-- Pilih Prodi (Fakultas Sains dan Teknologi) --</item>
+        <item>Program Studi Arsitektur</item>
+        <item>Program Studi Teknik Industri</item>
+        <item>Program Studi Informatika</item>
+        <item>Program Studi Sistem Informasi</item>
+    </array>
+</resources>

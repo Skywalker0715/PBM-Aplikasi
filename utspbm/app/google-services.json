@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "496022479407",
+    "firebase_url": "https://utspbm-2d104-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "utspbm-2d104",
+    "storage_bucket": "utspbm-2d104.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496022479407:android:2d03c088834239cc285cda",
+        "android_client_info": {
+          "package_name": "com.example.utspbm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7_ha9z7WaDuPms5YJR6qf4mdnF3Nvmvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "605168833948",
+    "firebase_url": "https://sampleofcrud-default-rtdb.firebaseio.com",
+    "project_id": "sampleofcrud",
+    "storage_bucket": "sampleofcrud.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605168833948:android:4a5b041a0d4e3da960e459",
+        "android_client_info": {
+          "package_name": "com.example.myfirebasecrud"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605168833948-qpngukos8vhgp42dbm3mk5vjsmilt83l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkmqBqb5pmHjqRCbPT20SVx7LC4ELJids"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605168833948-qpngukos8vhgp42dbm3mk5vjsmilt83l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

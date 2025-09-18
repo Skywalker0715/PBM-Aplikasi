@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textSize="40dp"
+        android:gravity="center"
+        android:textColor="#000000"
+        android:text="Selamat Datang"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="125dp"></RelativeLayout>
+
+    <TextView
+        android:id="@+id/namaUserTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Nama User"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="30dp"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="350dp"></RelativeLayout>
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="Logout"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:textSize="20sp"
+        android:background="#800080"
+        android:textStyle="bold"/>
+
+
+
+
+
+</LinearLayout>

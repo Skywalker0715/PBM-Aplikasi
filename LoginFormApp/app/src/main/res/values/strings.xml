@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Login Form App</string>
+    <string name="progressbar_dan_textview_persentase"><![CDATA[/> <!-- ProgressBar dan TextView persentase -->]]></string>
+</resources>

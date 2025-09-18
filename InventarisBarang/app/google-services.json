@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "189518031477",
+    "firebase_url": "https://inventarisbarang-9a1f4-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "inventarisbarang-9a1f4",
+    "storage_bucket": "inventarisbarang-9a1f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189518031477:android:4c9f0152594a2a1c10a63c",
+        "android_client_info": {
+          "package_name": "com.example.inventarisbarang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKBNdUYBuT0JKI7jVTtMcAU8KIIzWqFcU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

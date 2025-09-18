@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="#f4f4f4"
+    tools:context=".RegisterActivity">
+
+    <!-- Tambahkan Logo -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="20dp"
+        android:src="@drawable/ukmc"
+        android:contentDescription="@string/progressbar_dan_textview_persentase"/>
+
+    <ProgressBar
+        android:id="@+id/progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:max="100"
+        android:visibility="gone"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/persentase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Loading..."
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:visibility="gone"/>
+
+    <!-- EditText untuk NIM -->
+    <EditText
+        android:id="@+id/userNameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="Masukan Username"
+        android:drawableStart="@drawable/user"
+        android:drawablePadding="20dp"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:background="@color/design_default_color_primary"
+        android:textColor="#FF000000"/>
+
+    <!-- EditText untuk Password -->
+    <EditText
+        android:id="@+id/passwordInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:drawableStart="@drawable/key"
+        android:drawablePadding="16dp"
+        android:background="@color/design_default_color_primary"
+        android:textColor="#FF000000"/>
+
+    <!-- Tombol Register -->
+    <Button
+        android:id="@+id/registerButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:text="Register"
+        android:textStyle="bold"
+        android:backgroundTint="@color/design_default_color_primary"
+        android:textColor="#FF000000"/>
+</LinearLayout>

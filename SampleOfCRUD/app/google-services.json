@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "585490855453",
+    "firebase_url": "https://sampleofcrud-76135-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sampleofcrud-76135",
+    "storage_bucket": "sampleofcrud-76135.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585490855453:android:6de051d9292cca3debb8f4",
+        "android_client_info": {
+          "package_name": "com.example.sampleofcrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaZ8SWLGFzzrFCmenur1_ahLfZXa9gifw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

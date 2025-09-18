@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center_horizontal"
+    android:gravity="center_horizontal"
+    android:background="@drawable/bg_app"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:textColor="@color/black"
+        android:text="TAMBAH PESERTA KELAS" />
+
+    <EditText
+        android:id="@+id/nim_peserta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nim Anda"
+        android:textColor="@color/black"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/nama_peserta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:hint="Nama Anda"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/email_peserta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan Email Anda"
+        android:textColor="@color/black"
+        android:inputType="textEmailAddress" />
+
+    <EditText
+        android:id="@+id/prodi_peserta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan Nama Prodi"
+        android:textColor="@color/black"
+        android:enabled="false"
+        android:inputType="text" />
+
+    <Spinner
+        android:id="@+id/spn_prodi_peserta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:entries="@array/pilihProdi" />
+
+
+    <Button
+        android:id="@+id/bt_submit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit" />
+
+</LinearLayout>
+
